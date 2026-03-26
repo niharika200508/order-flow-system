@@ -1,0 +1,8 @@
+{
+    "ESP8266_01": {
+        "temperature": 17.18,
+        "vibration": 17.0,
+        "fault_prediction": 0,
+        "fault_probability": 13.91
+    }
+}
